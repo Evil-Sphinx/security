@@ -38,6 +38,9 @@ export function getAuditScope(base?: string, head?: string): string {
     // Default to working directory diff if no commits are provided
     const args: string[] = ["diff"];
 
+    console.error("base", base)
+    console.error("head", head)
+
     // Add commit range if both base and head are provided
     if (base !== undefined && head !== undefined) {
         args.push(base, head);
